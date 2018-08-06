@@ -9,8 +9,10 @@ Using this middleware with Loopback is incredibly easy.  Simply add the followin
           "root": "$!../client"
         }
       ]
-    }
+    },
+    "loopback#urlNotFound": {} // Optional (LoopBack's default)
   },
 ```
 
 The `/client` directory is the default static resources directory.  Feel free to adjust as you see fit.
+If you're using `loopback#urlNotFound`, this `express-history-api-fallback` config needs to be configured first (above).
